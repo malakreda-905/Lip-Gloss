@@ -16,11 +16,11 @@ header{display:flex;align-items:center;justify-content:space-between;padding:14p
 .logo b{color:var(--acc);font-weight:inherit;transition:color .4s}
 .tools{display:flex;gap:8px}
 .pill{border:1.5px solid var(--line);background:var(--card);border-radius:99px;padding:6px 16px;font-weight:700}
-.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:32px;align-items:center;padding:24px 0 56px}
+.hero{display:grid;justify-items:center;text-align:center;padding:48px 0 24px}
 .hero h1{font-size:clamp(2.6rem,7vw,5rem);margin:0 0 12px}
 .gl{background:radial-gradient(circle at var(--x,25%) var(--y,18%),#fff 0,rgba(255,255,255,0) 17%),linear-gradient(120deg,var(--acc),var(--acc2));-webkit-background-clip:text;background-clip:text;color:transparent;padding-bottom:.1em}
-.hero p{font-size:1.15rem;color:var(--mut);max-width:34ch;margin:0 0 24px}
-.btns{display:flex;gap:12px;flex-wrap:wrap}
+.hero p{font-size:1.15rem;color:var(--mut);max-width:40ch;margin:0 auto 24px}
+.btns{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
 .btn{border:0;border-radius:99px;padding:13px 26px;font-weight:700;background:linear-gradient(120deg,var(--acc),var(--acc2));color:#fff;text-decoration:none;display:inline-block;box-shadow:0 10px 24px -10px var(--acc);transition:transform .2s}
 .btn:hover{transform:translateY(-2px)}
 .btn.alt{background:transparent;color:var(--ink);border:2px solid var(--ink);box-shadow:none}
@@ -90,3 +90,8 @@ body.open .dr{transform:none}body.open .shade{opacity:1;pointer-events:auto}
 @keyframes up{from{opacity:0;transform:translateY(18px)}}
 @media (max-width:760px){.hero{grid-template-columns:1fr}.ev{grid-template-columns:1fr}.stage{max-width:420px;margin:auto}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+
+.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+figure{margin:0;background:var(--card);border:2px solid var(--line);border-radius:28px;overflow:hidden}
+figure img{width:100%;aspect-ratio:3/4;object-fit:cover}
+figcaption{padding:14px 18px;font-weight:700}
