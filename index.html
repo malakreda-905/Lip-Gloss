@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SLSupply — Lip Gloss</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@700&family=Bagel+Fat+One&family=Tajawal:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E💄%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="logo disp">SL<b>Supply</b></div>
+  <div class="tools"><button class="pill" id="lang">EN</button></div>
+</header>
+
+<div class="hero" id="hero">
+  <div>
+    <h1 class="disp gl a1" id="h1" data-i="h1"></h1>
+    <p class="a2" data-i="sub"></p>
+    <div class="btns a3"><a class="btn" href="#shades" data-i="cta1"></a><a class="btn alt" href="#offers" data-i="cta2"></a></div>
+  </div>
+  <div class="stage a4"><img src="assets/images/hero.jpg" alt="SLSupply lip gloss tubes in Hot Cherry and Chocolate"><div class="sticker"><span>19</span><small data-i="each"></small></div></div>
+</div>
+
+<section id="shades">
+  <h2 class="disp" data-i="shT"></h2><p class="sub" data-i="shS"></p>
+  <div class="shades" id="grid"></div>
+</section>
+
+<section id="offers">
+  <h2 class="disp" data-i="ofT"></h2><p class="sub" data-i="ofS"></p>
+  <div class="offers">
+    <div class="tk"><span class="n">2</span><div><div class="p"><s>38</s> → 30</div><small data-i="o2"></small></div></div>
+    <div class="tk"><span class="n">3</span><div><div class="p"><s>57</s> → 50</div><small data-i="o3"></small></div></div>
+  </div>
+</section>
+
+<section>
+  <div class="ev">
+    <div><h2 class="disp" data-i="evT"></h2><p data-i="evS"></p></div>
+    <div class="cd" id="cd"></div>
+  </div>
+</section>
+<footer>SLSupply · Gloss &amp; Glow</footer>
+</div>
+
+<button class="bag" id="bagBtn"><span data-i="bag"></span><i id="cnt">0</i></button>
+<div class="shade" id="sh"></div>
+<aside class="dr" id="dr" aria-label="Bag">
+  <div style="display:flex;justify-content:space-between;align-items:center"><h2 class="disp" data-i="bag"></h2><button class="pill" id="x">✕</button></div>
+  <div id="lines"></div>
+  <div class="tot" id="tot"></div>
+  <h2 class="disp" style="font-size:1.5rem" data-i="payT"></h2>
+  <p class="sub" style="margin-bottom:4px" data-i="payS"></p>
+  <div class="chips" id="chips"></div>
+  <div id="panel"></div>
+  <input class="in2" id="nm" data-ph="nm" autocomplete="name">
+  <label class="up"><span data-i="up"></span><input type="file" id="file" accept="image/*" hidden><img id="pv" alt="" hidden></label>
+  <button class="btn wa" id="wa" data-i="wa"></button>
+</aside>
+<div class="toast" id="toast" role="status"></div>
+
+<script src="js/config.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
