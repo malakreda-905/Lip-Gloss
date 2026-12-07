@@ -12,6 +12,7 @@ const PAY=[
  {k:"an",n:{ar:"البنك العربي الوطني",en:"ANB"},bank:{ar:"البنك العربي الوطني",en:"Arab National Bank (ANB)"},who:"لطيفه فيصل بن عبدالعزيز العبيسي",acc:"991107525348803",iban:"SA3030100991107525348803"}];
 const T={ar:{
  h1:"لمعتكِ، بصمتكِ",sub:"ملمّعات شفاه SLSupply بأربع درجات، كل واحدة بـ 19 ر.س فقط.",cta1:"اختاري درجتك",cta2:"شاهدي العروض",each:"ر.س للواحد",
+ gT:"شاهدي اللمعة على الواقع",gS:"الدرجات على ثلاث بشرات، وكيس SLSupply بثلاث ملمّعات.",g1:"الدرجات على كل درجات البشرة",g2:"كيس SLSupply بثلاث ملمّعات",
  shT:"الدرجات الأربع",shS:"اضغطي على الصورة لتتلوّن الصفحة بدرجتك.",add:"أضيفي للحقيبة",cur:"ر.س",
  ofT:"عروض الشراء",ofS:"اخلطي أي درجات تحبينها.",o2:"أي درجتين بـ 30 ر.س، وفّري 8",o3:"أي ثلاث درجات بـ 50 ر.س، وفّري 7",
  evT:"إطلاق Gloss & Glow",evS:"زورونا في ركننا بالبهو يوم 8 ديسمبر وجرّبوا الملمّعات بأنفسكم.",evNow:"الفعالية اليوم، بانتظاركم!",
@@ -22,6 +23,7 @@ const T={ar:{
  att:"أرفقي صورة التحويل داخل المحادثة.",ord:"طلب جديد من SLSupply",pm:"طريقة الدفع",nmL:"الاسم",none:"أضيفي درجة أولاً."},
  en:{
  h1:"Your shine, your signature",sub:"SLSupply lip glosses in four shades, SAR 19 each.",cta1:"Pick your shade",cta2:"See offers",each:"SAR each",
+ gT:"See the shine for real",gS:"The shades on three skin tones, and the SLSupply 3-tube pouch.",g1:"The shades on every skin tone",g2:"The SLSupply 3-tube pouch",
  shT:"The four shades",shS:"Tap a photo and the page takes on that shade.",add:"Add to bag",cur:"SAR",
  ofT:"Bundle offers",ofS:"Mix any shades you like.",o2:"Any 2 shades for SAR 30, save 8",o3:"Any 3 shades for SAR 50, save 7",
  evT:"Gloss & Glow launch",evS:"Visit our corner in the lobby on 8 December and try the glosses yourself.",evNow:"The event is today. See you there!",
